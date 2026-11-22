@@ -1,0 +1,48 @@
+role,component,model,price_kzt,source,date
+accountant,CPU,"AMD Ryzen 5 8500G, AM5, OEM (6C/12T, Radeon 740M)",63990,https://shop.kz/offer/protsessor-amd-ryzen-5-8500g-am5-oem/,2026-11-22
+accountant,CPU cooler,"DeepCool AG400 (AM5, 150 mm)",10990,https://shop.kz/offer/kuler-deepcool-ag400/,2026-11-22
+accountant,Motherboard,"Gigabyte B650M D3HP (REV1.3), AM5, mATX, 4x DDR5",82990,https://shop.kz/offer/materinskaya-plata-gigabyte-b650m-d3hp-rev1-3-am5/,2026-11-22
+accountant,Memory,AMD Radeon R5 DDR5-5200 1x16 GB (R5516G5200U1S-U),122990,https://shop.kz/offer/ddr-5-dimm-16-gb-5200-mhz-amd-radeon-r5-entertainment-series-box-r5516g5200u1s-u/,2026-11-22
+accountant,SSD,"Kingston NV3 1 TB, M.2 2280, PCIe 4.0 NVMe",85990,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-11-22
+accountant,Power supply,"MSI MAG A650BN, 650 W, 80 PLUS Bronze",24590,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-11-22
+accountant,Case,"Ocypus Gamma C50 BK, mATX, cooler <=160 mm, GPU <=340 mm",11690,https://shop.kz/offer/korpus-ocypus-gamma-c50-bk-black/,2026-11-22
+accountant,Monitor,Philips 24E1N1200A 23.8in IPS FHD 120 Hz,52100,https://shop.kz/offer/monitor-23-8-philips-24e1n1200a-01-black/,2026-11-22
+accountant,Operating system,"Microsoft Windows 11 Home 64-bit, OEM (DVD)",79990,https://shop.kz/offer/microsoft-windows-11-home-64-bit-dvd/,2026-11-22
+accountant,Keyboard + mouse,"Logitech MK120, wired USB",8990,https://shop.kz/offer/klaviatura-logitech-mk120-black-usb-mysh/,2026-11-22
+accountant,TOTAL,accountant total,544310,,2026-11-22
+sales,CPU,"AMD Ryzen 5 8500G, AM5, OEM (6C/12T, Radeon 740M)",63990,https://shop.kz/offer/protsessor-amd-ryzen-5-8500g-am5-oem/,2026-11-22
+sales,CPU cooler,"DeepCool AG400 (AM5, 150 mm)",10990,https://shop.kz/offer/kuler-deepcool-ag400/,2026-11-22
+sales,Motherboard,"Gigabyte B650M D3HP (REV1.3), AM5, mATX, 4x DDR5",82990,https://shop.kz/offer/materinskaya-plata-gigabyte-b650m-d3hp-rev1-3-am5/,2026-11-22
+sales,Memory,AMD Radeon R5 Gamer DDR5-5600 2x16 GB kit (R5S532G5600U1K),282990,https://shop.kz/offer/ddr-5-dimm-32-gb-5600-mhz-amd-radeon-r5-gamer-2x-16-gb-kit-box-r5s532g5600u1k/,2026-11-22
+sales,SSD,"Kingston NV3 1 TB, M.2 2280, PCIe 4.0 NVMe",85990,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-11-22
+sales,Power supply,"MSI MAG A650BN, 650 W, 80 PLUS Bronze",24590,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-11-22
+sales,Case,"Ocypus Gamma C50 BK, mATX, cooler <=160 mm, GPU <=340 mm",11690,https://shop.kz/offer/korpus-ocypus-gamma-c50-bk-black/,2026-11-22
+sales,Monitor,Philips 24E1N1200A 23.8in IPS FHD 120 Hz,52100,https://shop.kz/offer/monitor-23-8-philips-24e1n1200a-01-black/,2026-11-22
+sales,Operating system,"Microsoft Windows 11 Home 64-bit, OEM (DVD)",79990,https://shop.kz/offer/microsoft-windows-11-home-64-bit-dvd/,2026-11-22
+sales,Keyboard + mouse,"Logitech MK120, wired USB",8990,https://shop.kz/offer/klaviatura-logitech-mk120-black-usb-mysh/,2026-11-22
+sales,TOTAL,sales total,704310,,2026-11-22
+webdev,CPU,"AMD Ryzen 7 7700, AM5, OEM (8C/16T)",100990,https://shop.kz/offer/protsessor-amd-ryzen-7-7700-am5-oem/,2026-11-22
+webdev,CPU cooler,"DeepCool AG400 (AM5, 150 mm)",10990,https://shop.kz/offer/kuler-deepcool-ag400/,2026-11-22
+webdev,Motherboard,"Gigabyte B650M D3HP (REV1.3), AM5, mATX, 4x DDR5",82990,https://shop.kz/offer/materinskaya-plata-gigabyte-b650m-d3hp-rev1-3-am5/,2026-11-22
+webdev,Memory,AMD Radeon R5 Gamer DDR5-5600 2x16 GB kit (R5S532G5600U1K),282990,https://shop.kz/offer/ddr-5-dimm-32-gb-5600-mhz-amd-radeon-r5-gamer-2x-16-gb-kit-box-r5s532g5600u1k/,2026-11-22
+webdev,SSD,"Kingston NV3 1 TB, M.2 2280, PCIe 4.0 NVMe",85990,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-11-22
+webdev,Power supply,"MSI MAG A650BN, 650 W, 80 PLUS Bronze",24590,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-11-22
+webdev,Case,"Ocypus Gamma C50 BK, mATX, cooler <=160 mm, GPU <=340 mm",11690,https://shop.kz/offer/korpus-ocypus-gamma-c50-bk-black/,2026-11-22
+webdev,Monitor,AOC Q27B36X 27in IPS 2560x1440 144 Hz,86990,https://shop.kz/offer/monitor-27-aoc-q27b36x-black/,2026-11-22
+webdev,Operating system,"Ubuntu LTS (free, GPL/Canonical licence)",0,https://ubuntu.com/download/desktop,2026-11-22
+webdev,Keyboard + mouse,"Logitech MK120, wired USB",8990,https://shop.kz/offer/klaviatura-logitech-mk120-black-usb-mysh/,2026-11-22
+webdev,TOTAL,webdev total,696210,,2026-11-22
+designer,CPU,"AMD Ryzen 7 8700G, AM5, OEM (8C/16T, Radeon 780M)",164990,https://shop.kz/offer/protsessor-amd-ryzen-7-8700g-am5-oem/,2026-11-22
+designer,CPU cooler,"DeepCool AG400 (AM5, 150 mm)",10990,https://shop.kz/offer/kuler-deepcool-ag400/,2026-11-22
+designer,Motherboard,"Gigabyte B650M D3HP (REV1.3), AM5, mATX, 4x DDR5",82990,https://shop.kz/offer/materinskaya-plata-gigabyte-b650m-d3hp-rev1-3-am5/,2026-11-22
+designer,Memory,AMD Radeon R5 Gamer DDR5-5600 2x16 GB kit (R5S532G5600U1K),282990,https://shop.kz/offer/ddr-5-dimm-32-gb-5600-mhz-amd-radeon-r5-gamer-2x-16-gb-kit-box-r5s532g5600u1k/,2026-11-22
+designer,SSD,"Kingston NV3 1 TB, M.2 2280, PCIe 4.0 NVMe",85990,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-11-22
+designer,Power supply,"MSI MAG A650BN, 650 W, 80 PLUS Bronze",24590,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-11-22
+designer,Case,"Ocypus Gamma C50 BK, mATX, cooler <=160 mm, GPU <=340 mm",11690,https://shop.kz/offer/korpus-ocypus-gamma-c50-bk-black/,2026-11-22
+designer,Monitor,"ASUS ProArt PA278CGV 27in IPS 2560x1440, 100% sRGB, factory-calibrated dE<2",286990,https://shop.kz/offer/monitor-27-asus-pa278cgv-black-gray/,2026-11-22
+designer,Operating system,"Microsoft Windows 11 Home 64-bit, OEM (DVD)",79990,https://shop.kz/offer/microsoft-windows-11-home-64-bit-dvd/,2026-11-22
+designer,Keyboard + mouse,"Logitech MK120, wired USB",8990,https://shop.kz/offer/klaviatura-logitech-mk120-black-usb-mysh/,2026-11-22
+designer,TOTAL,designer total,1040200,,2026-11-22
+ALL,GRAND TOTAL,"all four workstations incl. monitors, OS, keyboards",2985030,,2026-11-22
+ALL,BUDGET,"3,000,000 KZT limit",3000000,,2026-11-22
+ALL,RESERVE,budget minus grand total,14970,,2026-11-22
