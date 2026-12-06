@@ -32,23 +32,23 @@ Times are the guest's clock (`time /t` in `win-test`). The guest is set to a dif
 ### Notes on some results
  
 - **12:** the route to 8.8.8.8 has **one hop**. Not an error: VirtualBox NAT hides every router between the guest and the internet.
-- **11:** the DNS server that answered is 192.168.1.1 (`813Gv2-2.Home`) — the home router; VirtualBox passes the host's DNS to the guest.
-- **13 + 14 + 16** agree with each other: PID 572 is `svchost.exe`, and challenge 16 shows that this svchost runs `RpcEptMapper, RpcSs` — the RPC service is what listens on port 135.
-- **17:** `ERROR: Access is denied for "C:\Windows\Logs\MeasuredBoot\"` — that folder needs Administrator; the rest of the tree was listed.
-- **19:** proof that `/XF *.txt` worked: the log shows `Files: 1 total, 0 copied, 1 skipped` (info.txt, 34 bytes), and `dir /s /b C:\dojo-copy` lists only `a`, `a\b`, `a\b\c` and `evidence` — no info.txt.
-- **20:** *"Windows Resource Protection did not find any integrity violations."* — every protected system file matches its original version, nothing is damaged, so no repair (`sfc /scannow`) is needed.
+- **11:** the DNS server that answered is 192.168.1.1 (`813Gv2-2.Home`) - the home router; VirtualBox passes the host's DNS to the guest.
+- **13 + 14 + 16** agree with each other: PID 572 is `svchost.exe`, and challenge 16 shows that this svchost runs `RpcEptMapper, RpcSs` - the RPC service is what listens on port 135.
+- **17:** `ERROR: Access is denied for "C:\Windows\Logs\MeasuredBoot\"` - that folder needs Administrator; the rest of the tree was listed.
+- **19:** proof that `/XF *.txt` worked: the log shows `Files: 1 total, 0 copied, 1 skipped` (info.txt, 34 bytes), and `dir /s /b C:\dojo-copy` lists only `a`, `a\b`, `a\b\c` and `evidence` - no info.txt.
+- **20:** *"Windows Resource Protection did not find any integrity violations."* - every protected system file matches its original version, nothing is damaged, so no repair (`sfc /scannow`) is needed.
  
 ## Read the help
  
-- **17: `forfiles /?`** — the switch is **`/D`**: *"Selects files with a last modified date greater than or equal to (+) … the specified date using the MM/dd/yyyy format"*. So "the last 7 days" is `/D +11/29/2026` (today is 12/06/2026). The help also showed that `/D -7` would do the opposite — files **older** than 7 days — and that the date must be **MM/dd/yyyy** (the example `FORFILES /D +12/6/2026`). `/S` recurses into subfolders, `/P` sets the starting folder, `@fdate @path` in `/C` prints the date and the full path.
-- **19: `robocopy /?`** — three switches: **`/MIR`** *"MIRror a directory tree (equivalent to /E plus /PURGE)"*; **`/XF`** *"eXclude Files matching given names/paths/wildcards"* → `/XF *.txt`; **`/LOG:file`** *"output status to LOG file"*.
+- **17: `forfiles /?`** - the switch is **`/D`**: *"Selects files with a last modified date greater than or equal to (+) … the specified date using the MM/dd/yyyy format"*. So "the last 7 days" is `/D +11/29/2026` (today is 12/06/2026). The help also showed that `/D -7` would do the opposite - files **older** than 7 days - and that the date must be **MM/dd/yyyy** (the example `FORFILES /D +12/6/2026`). `/S` recurses into subfolders, `/P` sets the starting folder, `@fdate @path` in `/C` prints the date and the full path.
+- **19: `robocopy /?`** - three switches: **`/MIR`** *"MIRror a directory tree (equivalent to /E plus /PURGE)"*; **`/XF`** *"eXclude Files matching given names/paths/wildcards"* → `/XF *.txt`; **`/LOG:file`** *"output status to LOG file"*.
  
 ## Five hardest
  
-`evidence/output-for-five-hardest.txt` — output of challenges **7, 13, 14, 17 and 19**, appended with `>>`, each under a `===` header line. For 19 the log of the real run is included (running robocopy again would copy nothing, because everything is already mirrored).
+[evidence/output-for-five-hardest.txt](evidence/output-for-five-hardest.txt) - output of challenges **7, 13, 14, 17 and 19**, appended with `>>`, each under a `===` header line. For 19 the log of the real run is included (running robocopy again would copy nothing, because everything is already mirrored).
  
 ## What did not work the first time
  
-1. **10 and 14 — I copied the placeholder.** I typed `ping -n 2 <10.0.2.1>` with the angle brackets: `The syntax of the command is incorrect.` In cmd, `<` is input redirection, not part of the address. For 14 I ran `tasklist /fi "PID eq 1234"` with an example PID instead of my own 572: `No tasks are running which match the specified criteria.`
-2. **17 — wrong date format.** `forfiles … /d +29.11.2026` gave `ERROR: Invalid date specified.` Reading `forfiles /?` showed the format is `MM/dd/yyyy`, and that the `+` sign means "on or after". `/d +11/29/2026` worked.
-3. **19 — where the log goes.** The log is written to `C:\dojo-robocopy.log`, outside `C:\dojo`, so robocopy does not try to copy the file it is writing at the same time.
+1. **10 and 14 - I copied the placeholder.** I typed `ping -n 2 <10.0.2.1>` with the angle brackets: `The syntax of the command is incorrect.` In cmd, `<` is input redirection, not part of the address. For 14 I ran `tasklist /fi "PID eq 1234"` with an example PID instead of my own 572: `No tasks are running which match the specified criteria.`
+2. **17 - wrong date format.** `forfiles … /d +29.11.2026` gave `ERROR: Invalid date specified.` Reading `forfiles /?` showed the format is `MM/dd/yyyy`, and that the `+` sign means "on or after". `/d +11/29/2026` worked.
+3. **19 - where the log goes.** The log is written to `C:\dojo-robocopy.log`, outside `C:\dojo`, so robocopy does not try to copy the file it is writing at the same time.
