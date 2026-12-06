@@ -52,3 +52,6 @@ Times are the guest's clock (`time /t` in `win-test`). The guest is set to a dif
 1. **10 and 14 - I copied the placeholder.** I typed `ping -n 2 <10.0.2.1>` with the angle brackets: `The syntax of the command is incorrect.` In cmd, `<` is input redirection, not part of the address. For 14 I ran `tasklist /fi "PID eq 1234"` with an example PID instead of my own 572: `No tasks are running which match the specified criteria.`
 2. **17 - wrong date format.** `forfiles … /d +29.11.2026` gave `ERROR: Invalid date specified.` Reading `forfiles /?` showed the format is `MM/dd/yyyy`, and that the `+` sign means "on or after". `/d +11/29/2026` worked.
 3. **19 - where the log goes.** The log is written to `C:\dojo-robocopy.log`, outside `C:\dojo`, so robocopy does not try to copy the file it is writing at the same time.
+
+## AI use
+Claude (AI): README formatting

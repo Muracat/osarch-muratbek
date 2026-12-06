@@ -14,9 +14,9 @@
 | 2 | A Windows guest, and a network | [labs/lab02-windows-vm](labs/lab02-windows-vm) |done |
 | 3 | Teardown | [labs/lab03-teardown](labs/lab03-teardown) | done |
 | 4 | Partition, mirror, fail, recover | [labs/lab04-storage](labs/lab04-storage) | done |
-| 5 | Encoding forensics | [labs/lab05-encoding](labs/lab05-encoding) | |
-| 6 | Live processes and memory pressure | [labs/lab06-processes](labs/lab06-processes) | |
-| 7 | CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo) | |
+| 5 | Encoding forensics | [labs/lab05-encoding](labs/lab05-encoding) | done |
+| 6 | Live processes and memory pressure | [labs/lab06-processes](labs/lab06-processes) | done |
+| 7 | CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo) | done |
 | 8 | Bandit and your first bash script | [labs/lab08-bandit](labs/lab08-bandit) | |
 | 9 | Help-system scavenger hunt | [labs/lab09-powershell-help](labs/lab09-powershell-help) | |
 | 10 | The fleet report | [labs/lab10-pipeline](labs/lab10-pipeline) | |
@@ -28,7 +28,7 @@
 | # | Title | Folder | Submitted |
 |---|-------|--------|-----------|
 | 1 | VM build document | [tickets/ticket1-vm-build-doc](tickets/ticket1-vm-build-doc) | done |
-| 2 | Office hardware specification | [tickets/ticket2-office-spec](tickets/ticket2-office-spec) | |
+| 2 | Office hardware specification | [tickets/ticket2-office-spec](tickets/ticket2-office-spec) | done |
 | 3 | Network fault diagnosis | [tickets/ticket3-network-fault](tickets/ticket3-network-fault) | |
 | 4 | HR staff report script | [tickets/ticket4-hr-csv](tickets/ticket4-hr-csv) | |
 | 5 | Onboarding and offboarding | [tickets/ticket5-onboarding](tickets/ticket5-onboarding) | |
