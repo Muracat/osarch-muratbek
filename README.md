@@ -17,7 +17,7 @@
 | 5 | Encoding forensics | [labs/lab05-encoding](labs/lab05-encoding) | done |
 | 6 | Live processes and memory pressure | [labs/lab06-processes](labs/lab06-processes) | done |
 | 7 | CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo) | done |
-| 8 | Bandit and your first bash script | [labs/lab08-bandit](labs/lab08-bandit) | |
+| 8 | Bandit and your first bash script | [labs/lab08-bandit](labs/lab08-bandit) | done |
 | 9 | Help-system scavenger hunt | [labs/lab09-powershell-help](labs/lab09-powershell-help) | |
 | 10 | The fleet report | [labs/lab10-pipeline](labs/lab10-pipeline) | |
 | 11 | One tool, two shells | [labs/lab11-two-shells](labs/lab11-two-shells) | |
