@@ -46,16 +46,16 @@ The adapter was connected, DHCP was enabled, but the address was **169.254.31.19
 
 | File | What it proves |
 |---|---|
-| `evidence/linux-before-fault.txt` | Ubuntu reached 8.8.8.8 and google.com before the fault — "it was working on Friday" |
-| `evidence/windows-before-fault.txt` | the same for Windows (run in PowerShell, before the session) |
-| `evidence/linux-netplan-broken.txt` | the network config as the fault left it: `dhcp4: false`, `10.0.9.5/24`, gateway `10.0.2.1` |
-| `evidence/linux-after-reboot.txt` | after the fix and a reboot: `10.0.2.5/24 dynamic`, `default via 10.0.2.1`, gateway / 8.8.8.8 / google.com answer, `dhcp4: true`, `uptime` proving the reboot |
-| `evidence/win-fw-rules.txt` | all 493 Windows firewall rules at the time of the search — only one `Action: Block` (line 48) |
-| `evidence/win-fw-bad-rule.txt` | the blocking rule in detail (`verbose`): Out, Any, no program, `Local Setting`, Block |
-| `evidence/win-after-reboot.txt` | after the fix and a reboot: boot time, DHCP address 10.0.2.3 and lease time, gateway / 8.8.8.8 / google.com answer, the rule is gone |
-| `evidence/diagnosis-photos.pdf` | photos of the screen for the first part of the search on both machines (Linux rows 1–19, Windows rows 1–13) — the original record, because those outputs were not saved as text at the time (see section 5) |
-| `evidence/linux-diagnosis-from-photos.txt` | the Linux photos (PDF pages 1–4) **retyped as text**, marked as a transcription, with the gap between two photos marked |
-| `evidence/windows-diagnosis-from-photos.txt` | the Windows photos (PDF pages 5–11) **retyped as text**, marked as a transcription |
+| [evidence/linux-before-fault.txt](evidence/linux-before-fault.txt) | Ubuntu reached 8.8.8.8 and google.com before the fault — "it was working on Friday" |
+| [evidence/windows-before-fault.txt](evidence/windows-before-fault.txt) | the same for Windows (run in PowerShell, before the session) |
+| [evidence/linux-netplan-broken.txt](evidence/linux-netplan-broken.txt) | the network config as the fault left it: `dhcp4: false`, `10.0.9.5/24`, gateway `10.0.2.1` |
+| [evidence/linux-after-reboot.txt](evidence/linux-after-reboot.txt) | after the fix and a reboot: `10.0.2.5/24 dynamic`, `default via 10.0.2.1`, gateway / 8.8.8.8 / google.com answer, `dhcp4: true`, `uptime` proving the reboot |
+| [evidence/win-fw-rules.txt](evidence/win-fw-rules.txt) | all 493 Windows firewall rules at the time of the search — only one `Action: Block` (line 48) |
+| [evidence/win-fw-bad-rule.txt](evidence/win-fw-bad-rule.txt) | the blocking rule in detail (`verbose`): Out, Any, no program, `Local Setting`, Block |
+| [evidence/win-after-reboot.txt](evidence/win-after-reboot.txt) | after the fix and a reboot: boot time, DHCP address 10.0.2.3 and lease time, gateway / 8.8.8.8 / google.com answer, the rule is gone |
+| [evidence/diagnosis-photos.pdf](evidence/diagnosis-photos.pdf) | photos of the screen for the first part of the search on both machines (Linux rows 1–19, Windows rows 1–13) — the original record, because those outputs were not saved as text at the time (see section 5) |
+| [evidence/linux-diagnosis-from-photos.txt](evidence/linux-diagnosis-from-photos.txt) | the Linux photos (PDF pages 1–4) **retyped as text**, marked as a transcription, with the gap between two photos marked |
+| [evidence/windows-diagnosis-from-photos.txt](evidence/windows-diagnosis-from-photos.txt) | the Windows photos (PDF pages 5–11) **retyped as text**, marked as a transcription |
 
 ## 5. What I would do differently
 

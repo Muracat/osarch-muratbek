@@ -30,7 +30,7 @@
 | 1 | VM build document | [tickets/ticket1-vm-build-doc](tickets/ticket1-vm-build-doc) | done |
 | 2 | Office hardware specification | [tickets/ticket2-office-spec](tickets/ticket2-office-spec) | done |
 | 3 | Network fault diagnosis | [tickets/ticket3-network-fault](tickets/ticket3-network-fault) | |
-| 4 | HR staff report script | [tickets/ticket4-hr-csv](tickets/ticket4-hr-csv) | |
+| 4 | HR staff report script | [tickets/ticket4-hr-csv](tickets/ticket4-hr-csv) | done |
 | 5 | Onboarding and offboarding | [tickets/ticket5-onboarding](tickets/ticket5-onboarding) | |
 
 ## Tool of the Week
